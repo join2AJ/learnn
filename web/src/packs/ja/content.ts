@@ -129,6 +129,16 @@ export const resources: P["resources"] = [
     { title: "Tatoeba", url: "https://tatoeba.org", kind: "web", note: "Millions of example sentences with audio." },
     { title: "JLPT official site", url: "https://www.jlpt.jp/e/", kind: "web", note: "Test dates, levels, sample questions." },
   ] },
+  { id: "official", title: "Official resources from Japan (free)", items: [
+    { title: "JF Japanese e-Learning Minato", url: "https://minato-jf.jp/", kind: "web", level: "A1 → B1", note: "The Japan Foundation’s free online courses - self-study and live classes, with certificates." },
+    { title: "Irodori: Japanese for Life in Japan", url: "https://www.irodori.jpf.go.jp/en/", kind: "web", level: "A1 → A2", note: "Free Japan Foundation coursebook with audio for everyday life and work in Japan." },
+    { title: "Find a Japanese class near you (outside Japan)", url: "https://www.jpf.go.jp/e/project/japanese/education/network/", kind: "web", level: "All", note: "Japan Foundation search for Japanese-language schools and teachers worldwide, including India." },
+    { title: "Tsunagaru Hirogaru - Japanese for daily life", url: "https://tsunagarujp.bunka.go.jp/", kind: "web", level: "Beginner", note: "Agency for Cultural Affairs videos for living in Japan (shopping, hospital, city office)." },
+    { title: "JV-Campus", url: "https://www.jv-campus.org/en/", kind: "web", level: "All", note: "Japan Virtual Campus - online courses from Japanese universities, including Japanese language and culture." },
+    { title: "Study in Japan (JASSO)", url: "https://www.studyinjapan.go.jp/en/", kind: "web", level: "Planning", note: "Official guide to studying in Japan: universities, scholarships, costs, Japanese-language schools." },
+    { title: "Student visa - Immigration Services Agency", url: "https://www.moj.go.jp/isa/applications/status/student.html", kind: "web", level: "Planning", note: "Official conditions for the ‘Student’ status of residence." },
+    { title: "JETRO · Open for Professionals", url: "https://www.jetro.go.jp/en/hrportal/", kind: "web", level: "Career", note: "Government portal for working in Japan: job fairs, company database, visas, life in Japan and senpai stories." },
+  ] },
   { id: "apps", title: "Apps & speaking partners", items: [
     { title: "Anki", url: "https://apps.ankiweb.net", kind: "app", note: "Spaced-repetition flashcards for later stages." },
     { title: "WaniKani", url: "https://www.wanikani.com", kind: "app", note: "Kanji + vocabulary with mnemonics (first levels free)." },

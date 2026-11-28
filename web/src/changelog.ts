@@ -1,6 +1,9 @@
 /** Shown once after each update ("What's new"). Newest first. */
-export const APP_VERSION = "4.2";
+export const APP_VERSION = "4.3";
 export const CHANGELOG: { v: string; date: string; items: [string, string][] }[] = [
+  { v: "4.3", date: "28 Nov 2026", items: [
+    ["landmark", "Explore → Resources: new “Official resources from Japan” - free Japan Foundation courses (Minato, Irodori), find a class near you, Study in Japan, student visa info and JETRO’s jobs portal."],
+  ] },
   { v: "4.2", date: "18 Nov 2026", items: [
     ["sparkles", "Behind the scenes: the app is now ready for more languages - screens adapt to each course."],
     ["volume", "Voice settings follow the course language."],
